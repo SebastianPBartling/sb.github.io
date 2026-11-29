@@ -5,7 +5,7 @@ Universität Duisburg-Essen, Postdoc
 
 E-Mail: Sebastian.bartling 'at' uni-due 'dot' de,
 
-[CV](CV_Bewerbungen-6.pdf)
+[CV](CV_Bewerbungen-6_new.pdf)
 
 Area: Arithmetic geometry, p-adic Hodge theory, moduli spaces
 

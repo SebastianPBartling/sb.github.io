@@ -18,6 +18,7 @@ Articles:
 6. Close fields, affine Springer fibers and fundamental lemmas, joint work with Kazuhiro Ito, <a href="https://arxiv.org/abs/2603.18574">arxiv</a>,
 7. Parahoric motivic Hecke categories in equal and mixed characteristic, joint work with Rizacan &Ccedil;ilo&#287;lu, <a href="https://arxiv.org/abs/2609.05123">arxiv</a>
 8. Intersection theory in profinite families of Rapoport--Zink spaces, joint work with Andreas Mihatsch, <a href="Approx_RZ-24.pdf">pdf</a>
+
 Notes:
 Notes for a course on prismatic cohomology, <a href="https://www.dropbox.com/scl/fi/c1wm2rhs8y1937n7l32r3/Notes_lectures_Prismatic.pdf?rlkey=yyuyhv20gpetn894ydvu0ir5h&e=1&st=gajy0qot&dl=0">pdf</a>
 
